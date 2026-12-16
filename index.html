@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEYWEX — Digital Development Studio</title>
+
+    <meta name="description" content="DEYWEX — студия разработки сайтов, Telegram-ботов, Mini Apps и AI-решений. Автоматизируем процессы, создаём цифровые продукты и реализуем индивидуальные IT-проекты под задачи бизнеса.">
+    <meta name="keywords" content="разработка сайтов, telegram бот на заказ, mini apps, AI интеграция, DEYWEX, digital studio">
+    <meta name="author" content="DEYWEX">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="DEYWEX — Digital Development Studio">
+    <meta property="og:description" content="Создаём цифровые решения для вашего бизнеса: сайты, Telegram-боты, Mini Apps, AI.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vanekdev.github.io/deywex/">
+    <meta property="og:image" content="https://vanekdev.github.io/deywex/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="DEYWEX — Digital Development Studio">
+    <meta name="twitter:description" content="Создаём цифровые решения для вашего бизнеса: сайты, Telegram-боты, Mini Apps, AI.">
+    <meta name="twitter:image" content="https://vanekdev.github.io/deywex/og-image.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="favicon.svg">
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ПРЕЛОАДЕР -->
+    <div id="preloader">
+        <div class="preloader-text">
+            <span id="preloader-line1"></span>
+            <span id="preloader-line2"></span>
+            <span class="terminal-cursor">▊</span>
+        </div>
+    </div>
+
+    <!-- КУРСОР -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- НАВИГАЦИЯ -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">DEYWEX</a>
+            <div class="nav-links">
+                <a href="#about">О нас</a>
+                <a href="#tech">Технологии</a>
+                <a href="#services">Услуги</a>
+                <a href="#portfolio">Проекты</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#calc">Калькулятор</a>
+                <a href="#contact">Контакты</a>
+                <a href="https://t.me/deywex" class="nav-btn nav-channel" target="_blank">📢 Канал</a>
+                <a href="https://t.me/clown783" class="nav-btn nav-pulse" target="_blank">Написать</a>
+            </div>
+        </div>
+    </nav>
+
+    <canvas id="particles"></canvas>
+    <canvas id="globe-canvas"></canvas>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>DEYWEX</h1>
+            <p class="hero-subtitle">DIGITAL DEVELOPMENT STUDIO</p>
+            <p class="hero-skills">const skills = ["Сайты", "Telegram-боты", "AI", "Mini Apps"];</p>
+            <p class="hero-desc">Создаём цифровые решения для вашего бизнеса: сайты, Telegram-ботов, Mini Apps и AI-решения. Автоматизируем процессы и реализуем индивидуальные IT-проекты.</p>
+
+            <div class="terminal">
+                <div class="terminal-header">
+                    <span class="terminal-dot red"></span>
+                    <span class="terminal-dot yellow"></span>
+                    <span class="terminal-dot green"></span>
+                    <span class="terminal-title">deywex@studio:~$</span>
+                </div>
+                <div class="terminal-body">
+                    <span id="terminal-text"></span><span class="terminal-cursor">▊</span>
+                </div>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#contact" class="btn">Обсудить проект</a>
+                <a href="#portfolio" class="btn btn-outline">Наши работы</a>
+            </div>
+        </div>
+        <div class="scroll-indicator"><span></span></div>
+    </section>
+
+    <!-- СТАТИСТИКА -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item"><span class="stat-number" data-target="3">0</span><span class="stat-label">Года опыта</span></div>
+            <div class="stat-item"><span class="stat-number" data-target="10">0</span><span class="stat-label">Проектов</span></div>
+            <div class="stat-item"><span class="stat-number" data-target="15">0</span><span class="stat-label">Технологий</span></div>
+            <div class="stat-item"><span class="stat-number" data-target="100">0</span><span class="stat-label">% В срок</span></div>
+        </div>
+    </section>
+
+    <!-- О НАС -->
+    <section class="about reveal" id="about">
+        <h2>Кто мы такие</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>DEYWEX — студия разработки цифровых продуктов и индивидуальных IT-решений.</p>
+                <p>Мы создаём сайты, Telegram-ботов, Mini Apps, AI-агентов и инструменты автоматизации для бизнеса.</p>
+                <p>Подходим к каждому проекту индивидуально: изучаем задачу, подбираем подходящие технологии и разрабатываем решение, которое помогает достигать поставленных целей.</p>
+                <p>Мы открыты к новым идеям, нестандартным задачам и современным технологиям.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ТЕХНОЛОГИИ -->
+    <section class="tech reveal" id="tech">
+        <h2>Технологии</h2>
+        <p class="section-subtitle">Стек, с которым мы работаем</p>
+        <div class="tech-grid">
+            <div class="about-skills">
+                <div class="skill-item"><span>🐍</span> Python <span class="skill-level">core</span></div>
+                <div class="skill-item"><span>🤖</span> Telegram API <span class="skill-level">api</span></div>
+                <div class="skill-item"><span>⚡</span> HTML / CSS / JS <span class="skill-level">frontend</span></div>
+                <div class="skill-item"><span>🧠</span> AI / LLM <span class="skill-level">ai</span></div>
+                <div class="skill-item"><span>🗄️</span> SQLite <span class="skill-level">db</span></div>
+                <div class="skill-item"><span>🔗</span> API Integration <span class="skill-level">api</span></div>
+                <div class="skill-item"><span>🔧</span> Git / VPS <span class="skill-level">deploy</span></div>
+            </div>
+            <div class="cube-wrap">
+                <div class="cube">
+                    <div class="cube-face front">Python</div>
+                    <div class="cube-face back">aiogram</div>
+                    <div class="cube-face right">JS</div>
+                    <div class="cube-face left">AI</div>
+                    <div class="cube-face top">Mini Apps</div>
+                    <div class="cube-face bottom">Web</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- УСЛУГИ -->
+    <section class="services reveal" id="services">
+        <h2>Что мы делаем</h2>
+        <p class="section-subtitle">Четыре направления, в которых мы сильны. <strong style="color:#00ff88;">−10% на первый заказ</strong>.</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🌐</div>
+                <h3>Сайты и лендинги</h3>
+                <p>Продающие сайты, визитки, лендинги с анимациями. Адаптивно, быстро, красиво.</p>
+                <ul class="service-list">
+                    <li>Лендинги для продуктов</li>
+                    <li>Сайты-визитки</li>
+                    <li>Портфолио и резюме</li>
+                </ul>
+                <div class="price-block"><span class="price-new">от 5 000 ₽</span></div>
+                <a href="projects/websites.html" class="btn btn-outline" style="margin-top:20px;display:inline-block;">Подробнее →</a>
+            </div>
+            <div class="service-card featured">
+                <div class="service-icon">🤖</div>
+                <h3>Telegram-боты</h3>
+                <p>Умные боты для автоматизации: приём заявок, оплата, интеграции, AI-помощники.</p>
+                <ul class="service-list">
+                    <li>Боты для приёма заказов</li>
+                    <li>AI-боты (ChatGPT/Claude)</li>
+                    <li>Оплата и подписки</li>
+                </ul>
+                <div class="price-block"><span class="price-new">от 3 000 ₽</span></div>
+                <a href="projects/telegram-bots.html" class="btn btn-outline" style="margin-top:20px;display:inline-block;">Подробнее →</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📱</div>
+                <h3>Mini Apps</h3>
+                <p>Приложения прямо в Telegram. Магазины, игры, дашборды — всё внутри мессенджера.</p>
+                <ul class="service-list">
+                    <li>Магазины в Telegram</li>
+                    <li>Игровые механики</li>
+                    <li>Дашборды и панели</li>
+                </ul>
+                <div class="price-block"><span class="price-new">от 10 000 ₽</span></div>
+                <a href="projects/mini-apps.html" class="btn btn-outline" style="margin-top:20px;display:inline-block;">Подробнее →</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🧩</div>
+                <h3>Индивидуальная разработка</h3>
+                <p>Нестандартные IT-решения под задачу: AI-агенты, парсеры, автоматизация, API-интеграции.</p>
+                <ul class="service-list">
+                    <li>AI-агенты и ИИ</li>
+                    <li>Парсеры и сбор данных</li>
+                    <li>Автоматизация и API</li>
+                </ul>
+                <div class="price-block"><span class="price-new">от 5 000 ₽</span></div>
+                <a href="projects/custom-development.html" class="btn btn-outline" style="margin-top:20px;display:inline-block;">Подробнее →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПРОЕКТЫ -->
+    <section class="portfolio reveal" id="portfolio">
+        <h2>Проекты</h2>
+        <p class="section-subtitle">Каждый проект — реальная задача и результат</p>
+        <div class="portfolio-grid">
+
+            <div class="project-card tilt">
+                <div class="project-header">
+                    <span class="project-emoji">🛡️</span>
+                    <span class="project-tag">Mini App</span>
+                </div>
+                <h3>VPN Mini App</h3>
+                <div class="case-study">
+                    <div class="case-item"><span class="case-label">Проблема:</span><span>Владелец VPN тратил 2 часа в день на ручную выдачу ключей.</span></div>
+                    <div class="case-item"><span class="case-label">Решение:</span><span>Mini App с автовыдачей ключей через API 3x-ui и оплатой онлайн.</span></div>
+                    <div class="case-item"><span class="case-label">Результат:</span><span>Экономия 60 часов в месяц, клиенты получают ключи за 5 секунд.</span></div>
+                </div>
+                <div class="project-tech"><span>Python</span><span>aiogram</span><span>WebApp</span><span>3x-ui API</span></div>
+                <a href="projects/vpn-mini-app.html" class="btn btn-outline" style="margin-top:20px;display:inline-block;">Подробнее →</a>
+            </div>
+
+            <div class="project-card tilt">
+                <div class="project-header">
+                    <span class="project-emoji">📊</span>
+                    <span class="project-tag">Bot + Channel</span>
+                </div>
+                <h3>CryptoWave Bot</h3>
+                <div class="case-study">
+                    <div class="case-item"><span class="case-label">Проблема:</span><span>Нужен был автопостинг крипто-обзоров в канал без участия человека.</span></div>
+                    <div class="case-item"><span class="case-label">Решение:</span><span>Бот с меню разделов и автопостинг MARKET/NEWS в канал.</span></div>
+                    <div class="case-item"><span class="case-label">Результат:</span><span>Автопостинг 24/7: бот сам публикует обзоры по мере новостей и изменений рынка, охват вырос на 40%.</span></div>
+                </div>
+                <div class="project-tech"><span>Python</span><span>aiogram</span><span>CoinGecko API</span><span>AI</span></div>
+                <a href="projects/crypto-bot.html" class="btn btn-outline" style="margin-top:20px;display:inline-block;">Подробнее →</a>
+            </div>
+
+            <div class="project-card tilt">
+                <div class="project-header">
+                    <span class="project-emoji">🔮</span>
+                    <span class="project-tag">Bot + Payments</span>
+                </div>
+                <h3>Astrology Bot</h3>
+                <div class="case-study">
+                    <div class="case-item"><span class="case-label">Проблема:</span><span>Заявки терялись в личке, оплата и запись велись вручную.</span></div>
+                    <div class="case-item"><span class="case-label">Решение:</span><span>Бот с каталогом разборов, заявками и оплатой через Robokassa.</span></div>
+                    <div class="case-item"><span class="case-label">Результат:</span><span>Заявки и оплата автоматизированы, астролог тратит время только на консультации.</span></div>
+                </div>
+                <div class="project-tech"><span>Python</span><span>aiogram</span><span>SQLite</span><span>Robokassa</span></div>
+                <a href="projects/astro-bot.html" class="btn btn-outline" style="margin-top:20px;display:inline-block;">Подробнее →</a>
+            </div>
+
+            <div class="project-card tilt">
+                <div class="project-header">
+                    <span class="project-emoji">🧩</span>
+                    <span class="project-tag">Custom</span>
+                </div>
+                <h3>Индивидуальная разработка</h3>
+                <div class="case-study">
+                    <div class="case-item"><span class="case-label">Проблема:</span><span>Нужно нестандартное решение, которого нет в готовых шаблонах.</span></div>
+                    <div class="case-item"><span class="case-label">Решение:</span><span>Разработка под задачу: AI-агенты, парсеры, автоматизация, API-интеграции.</span></div>
+                    <div class="case-item"><span class="case-label">Результат:</span><span>Индивидуальное решение под ваш процесс, сроки и бюджет.</span></div>
+                </div>
+                <div class="project-tech"><span>Python</span><span>AI</span><span>API</span><span>Automation</span></div>
+                <a href="projects/custom-development.html" class="btn btn-outline" style="margin-top:20px;display:inline-block;">Подробнее →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section class="reviews reveal" id="reviews">
+        <h2>Что говорят наши клиенты</h2>
+        <p class="section-subtitle">Реальные отзывы о нашей работе</p>
+        <div class="reviews-grid">
+
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">«Всё понравилось! Исполнитель быстро сделал работу, всё объяснил и учёл мои пожелания. Результат получился хороший, именно то, что хотел. Спасибо за работу, буду обращаться ещё! Рекомендую.»</p>
+                <div class="review-author">
+                    <span class="review-name">@Nikiteks_17</span>
+                    <span class="review-project">Telegram-бот</span>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">«Работа выполнена быстро, качественно и в срок. Все пожелания были учтены, результат полностью устроил. Исполнитель вежлив, на связи, помог с настройкой. Однозначно рекомендую!»</p>
+                <div class="review-author">
+                    <span class="review-name">@DYakimova</span>
+                    <span class="review-project">Telegram-бот</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ПРЕИМУЩЕСТВА -->
+    <section class="advantages reveal" id="advantages">
+        <h2>Наши преимущества</h2>
+        <p class="section-subtitle">Почему выбирают DEYWEX</p>
+        <div class="advantages-grid">
+            <div class="advantage-item"><span>🎯</span><div><strong>Индивидуальный подход</strong><p>Каждый проект — под конкретную задачу бизнеса.</p></div></div>
+            <div class="advantage-item"><span>🧠</span><div><strong>Современные технологии</strong><p>Python, AI, Telegram API, Mini Apps.</p></div></div>
+            <div class="advantage-item"><span>🔗</span><div><strong>Интеграции API</strong><p>Подключаем CRM, платежи, таблицы, мессенджеры.</p></div></div>
+            <div class="advantage-item"><span>⚙️</span><div><strong>Автоматизация процессов</strong><p>Убираем рутину, настраиваем сценарии.</p></div></div>
+            <div class="advantage-item"><span>🛠️</span><div><strong>Сопровождение после запуска</strong><p>Помогаем с деплоем и правками после сдачи.</p></div></div>
+            <div class="advantage-item"><span>💡</span><div><strong>Гибкость в нестандартных идеях</strong><p>Открыты к экспериментам и новым технологиям.</p></div></div>
+        </div>
+    </section>
+
+    <!-- КАЛЬКУЛЯТОР -->
+    <section class="calc reveal" id="calc">
+        <h2>Калькулятор стоимости</h2>
+        <p class="section-subtitle">Отметь, что нужно — цена посчитается сама</p>
+        <div class="calc-grid">
+
+            <div class="calc-card" data-block="bot">
+                <h3>🤖 Telegram-боты</h3>
+                <label class="calc-base">
+                    <input type="checkbox" class="calc-base-input" data-price="3000" data-label="Telegram-бот">
+                    <span>Базовая настройка (меню, кнопки, эхо-бот)</span>
+                    <span class="calc-price">3000 ₽</span>
+                </label>
+                <div class="calc-extras">
+                    <label class="calc-option disabled">
+                        <input type="checkbox" data-price="2000" data-label="каталог товаров/услуг" disabled>
+                        <span>Каталог товаров/услуг</span>
+                        <span class="calc-price">+2000 ₽</span>
+                    </label>
+                    <label class="calc-option disabled">
+                        <input type="checkbox" data-price="1500" data-label="приём заявок" disabled>
+                        <span>Приём заявок (в ЛС/канал)</span>
+                        <span class="calc-price">+1500 ₽</span>
+                    </label>
+                    <label class="calc-option disabled">
+                        <input type="checkbox" data-price="3000" data-label="админ-панель" disabled>
+                        <span>Админ-панель (статистика, рассылка)</span>
+                        <span class="calc-price">+3000 ₽</span>
+                    </label>
+                    <label class="calc-option disabled">
+                        <input type="checkbox" data-price="4000" data-label="интеграция ИИ" disabled>
+                        <span>Интеграция ИИ (OpenAI/Gemini)</span>
+                        <span class="calc-price">+4000 ₽</span>
+                    </label>
+                    <label class="calc-option disabled">
+                        <input type="checkbox" data-price="3000" data-label="онлайн-оплата" disabled>
+                        <span>Онлайн-оплата (Robokassa/ЮKassa)</span>
+                        <span class="calc-price">+3000 ₽</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="calc-card" data-block="mini">
+                <h3>📱 Mini Apps (WebApp)</h3>
+                <label class="calc-base">
+                    <input type="checkbox" class="calc-base-input" data-price="8000" data-label="Mini App (WebApp)">
+                    <span>Простое приложение (личный кабинет, баланс)</span>
+                    <span class="calc-price">8000 ₽</span>
+                </label>
+                <div class="calc-extras">
+                    <label class="calc-option disabled">
+                        <input type="checkbox" data-price="6000" data-label="сложная логика (магазин, корзина)" disabled>
+                        <span>Сложная логика (магазин, корзина)</span>
+                        <span class="calc-price">+6000 ₽</span>
+                    </label>
+                    <label class="calc-option disabled">
+                        <input type="checkbox" data-price="2000" data-label="интеграция с ботом" disabled>
+                        <span>Интеграция с ботом (передача данных)</span>
+                        <span class="calc-price">+2000 ₽</span>
+                    </label>
+                    <label class="calc-option disabled">
+                        <input type="checkbox" data-price="5000" data-label="админ-панель для Mini App" disabled>
+                        <span>Админ-панель для управления</span>
+                        <span class="calc-price">+5000 ₽</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="calc-card" data-block="site">
+                <h3>🌐 Сайты / лендинги</h3>
+                <label class="calc-base">
+                    <input type="checkbox" class="calc-base-input" data-price="5000" data-label="Сайт-лендинг (адаптивный)">
+                    <span>Одностраничный лендинг (визитка, адаптивный)</span>
+                    <span class="calc-price">5000 ₽</span>
+                </label>
+                <div class="calc-extras">
+                    <label class="calc-option disabled">
+                        <input type="checkbox" data-price="1500" data-label="форма обратной связи" disabled>
+                        <span>Форма обратной связи / заявки</span>
+                        <span class="calc-price">+1500 ₽</span>
+                    </label>
+                    <label class="calc-option disabled">
+                        <input type="checkbox" data-price="3000" data-label="дизайн с нуля" disabled>
+                        <span>Дизайн с нуля (по макету)</span>
+                        <span class="calc-price">+3000 ₽</span>
+                    </label>
+                    <label class="calc-option disabled">
+                        <input type="checkbox" data-price="4000" data-label="анимации и 3D-эффекты" disabled>
+                        <span>Анимации и 3D-эффекты</span>
+                        <span class="calc-price">+4000 ₽</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="calc-card" data-block="custom">
+                <h3>🧩 Индивидуальная разработка</h3>
+                <label class="calc-base">
+                    <input type="checkbox" class="calc-base-input" data-price="5000" data-label="Индивидуальная разработка">
+                    <span>Нестандартное решение под задачу</span>
+                    <span class="calc-price">от 5000 ₽</span>
+                </label>
+            </div>
+
+        </div>
+
+        <div class="calc-result">
+            <div class="calc-total-label">Предварительная стоимость</div>
+            <div class="calc-total" id="calc-total">0 ₽</div>
+            <div class="calc-discount" id="calc-discount" style="display:none;"></div>
+            <div class="calc-note">Итоговая стоимость зависит от сложности, функционала и особенностей проекта. Точную цену мы определим после обсуждения задачи.</div>
+            <a href="#" id="calc-btn" class="btn btn-disabled" target="_blank">Обсудить проект</a>
+        </div>
+    </section>
+
+    <!-- ЭТАПЫ РАБОТЫ -->
+    <section class="process reveal" id="process">
+        <h2>Как мы работаем</h2>
+        <p class="section-subtitle">Простой процесс без сюрпризов</p>
+        <div class="process-grid">
+            <div class="process-step"><div class="step-number">01</div><div class="step-icon">💬</div><h3>Обсуждение</h3><p>Связываетесь с нами, обсуждаем задачу, цели и ограничения.</p></div>
+            <div class="process-step"><div class="step-number">02</div><div class="step-icon">📐</div><h3>Анализ и план</h3><p>Изучаем задачу, подбираем технологии, составляем план и оценку.</p></div>
+            <div class="process-step"><div class="step-number">03</div><div class="step-icon">⚡</div><h3>Разработка</h3><p>Делаем проект, показываем промежуточные результаты, вносим правки.</p></div>
+            <div class="process-step"><div class="step-number">04</div><div class="step-icon">🧪</div><h3>Тестирование</h3><p>Проверяем функционал, согласовываем детали.</p></div>
+            <div class="process-step"><div class="step-number">05</div><div class="step-icon">🚀</div><h3>Запуск</h3><p>Передаём готовый проект, помогаем с деплоем.</p></div>
+            <div class="process-step"><div class="step-number">06</div><div class="step-icon">🛠️</div><h3>Поддержка</h3><p>Помогаем с правками и развитием после запуска.</p></div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="contact reveal" id="contact">
+        <h2>Готовы начать проект?</h2>
+        <p>Напишите нам в Telegram — обсудим задачу, сроки и стоимость. <strong style="color:#00ff88;">−10% на первый заказ</strong>.</p>
+        <div class="contact-buttons">
+            <a href="https://t.me/clown783" class="btn btn-large" target="_blank">✈️ Написать нам</a>
+            <a href="https://t.me/deywex" class="btn btn-large btn-outline" target="_blank">📢 Канал</a>
+            <a href="https://t.me/deywex_team" class="btn btn-large btn-outline" target="_blank">👥 Команда</a>
+        </div>
+        <div class="contact-info">
+            <div class="contact-item"><span>⏰</span><span>Отвечаем в течение 2-3 часов</span></div>
+            <div class="contact-item"><span>💼</span><span>Digital Development Studio · Удалённо · По всему миру</span></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="https://t.me/clown783" target="_blank">Telegram</a>
+            <a href="https://t.me/deywex" target="_blank">Канал</a>
+            <a href="https://t.me/deywex_team" target="_blank">Команда</a>
+            <a href="https://kwork.ru/user/vanek_dev" target="_blank">Kwork</a>
+            <a href="https://www.avito.ru/user/c161481f12a6cf959d0532075dd729a0/profile" target="_blank">Авито</a>
+        </div>
+        <p>© 2026 DEYWEX. Все права защищены.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
